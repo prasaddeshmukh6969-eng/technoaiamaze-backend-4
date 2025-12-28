@@ -99,7 +99,7 @@ class Settings(BaseSettings):
     
     # Security
     JWT_SECRET: str
-    CORS_ORIGINS: str = "http://localhost:3000"
+   CORS_ORIGINS: str = "http://localhost:3000,https://ai.technoamaze.in,https://technoamaze.in"
     
     # Performance Tuning
     MAX_WORKERS: int = 4
