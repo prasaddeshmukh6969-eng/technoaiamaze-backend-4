@@ -133,4 +133,3 @@ def get_language_voice(language_code: str) -> str:
         "en-US": settings.DEFAULT_VOICE_MALE,
     }
     return language_map.get(language_code, settings.DEFAULT_VOICE_MALE)
-
